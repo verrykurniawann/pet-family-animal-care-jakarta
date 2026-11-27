@@ -1,0 +1,25 @@
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# Java compiled files
+*.class
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
